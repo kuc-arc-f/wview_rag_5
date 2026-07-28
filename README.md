@@ -1,6 +1,6 @@
 ﻿# wview_rag_5
 
- Version: 0.9.1
+ Version: 0.9.2
 
  date    : 2026/07/28
 
@@ -28,7 +28,7 @@ https://github.com/kuc-arc-f/rust_5ex/tree/main/rag_5sql
 
 * chat
 
-![img1](/images/wview_rag_2_1.png)
+![img1](/images/wview_rag_2_1_2.png)
 
 * history
 
@@ -102,3 +102,9 @@ build.bat
 
 https://zenn.dev/knaka0209/scraps/30ab243ccfe147
 
+***
+### version
+
+* VER_0_9_1: new
+
+***
