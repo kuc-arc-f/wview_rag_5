@@ -1,6 +1,6 @@
 ﻿# wview_rag_5
 
- Version: 0.9.2
+ Version: 0.9.3
 
  date    : 2026/07/28
 
@@ -105,6 +105,8 @@ https://zenn.dev/knaka0209/scraps/30ab243ccfe147
 ***
 ### version
 
+* VER_0_9_3: release page, README: embed add etc 
+* VER_0_9_2: fix, Layout change, home (React)
 * VER_0_9_1: new
 
 ***
